@@ -14,6 +14,85 @@ export type Database = {
   }
   public: {
     Tables: {
+      _bk_2122_profiles: {
+        Row: {
+          avatar_url: string | null
+          banned: boolean | null
+          bio: string | null
+          card_color: string | null
+          card_theme_id: string | null
+          created_at: string | null
+          dm_open: boolean | null
+          email: string | null
+          full_name: string | null
+          hide_university_number: boolean | null
+          id: string | null
+          major: Database["public"]["Enums"]["major_code"] | null
+          must_change_password: boolean | null
+          points: number | null
+          points_adjustment: number | null
+          suspended_until: string | null
+          terms_accepted_at: string | null
+          theme: string | null
+          university_number: string | null
+          updated_at: string | null
+          verified: boolean | null
+          warning_count: number | null
+          year: number | null
+        }
+        ComputedFields: never
+        Insert: {
+          avatar_url?: string | null
+          banned?: boolean | null
+          bio?: string | null
+          card_color?: string | null
+          card_theme_id?: string | null
+          created_at?: string | null
+          dm_open?: boolean | null
+          email?: string | null
+          full_name?: string | null
+          hide_university_number?: boolean | null
+          id?: string | null
+          major?: Database["public"]["Enums"]["major_code"] | null
+          must_change_password?: boolean | null
+          points?: number | null
+          points_adjustment?: number | null
+          suspended_until?: string | null
+          terms_accepted_at?: string | null
+          theme?: string | null
+          university_number?: string | null
+          updated_at?: string | null
+          verified?: boolean | null
+          warning_count?: number | null
+          year?: number | null
+        }
+        Update: {
+          avatar_url?: string | null
+          banned?: boolean | null
+          bio?: string | null
+          card_color?: string | null
+          card_theme_id?: string | null
+          created_at?: string | null
+          dm_open?: boolean | null
+          email?: string | null
+          full_name?: string | null
+          hide_university_number?: boolean | null
+          id?: string | null
+          major?: Database["public"]["Enums"]["major_code"] | null
+          must_change_password?: boolean | null
+          points?: number | null
+          points_adjustment?: number | null
+          suspended_until?: string | null
+          terms_accepted_at?: string | null
+          theme?: string | null
+          university_number?: string | null
+          updated_at?: string | null
+          verified?: boolean | null
+          warning_count?: number | null
+          year?: number | null
+        }
+        Relationships: []
+      }
       _bk_216_dm_policies: {
         Row: {
           backed_up_at: string | null
@@ -22,6 +101,7 @@ export type Database = {
           qual: string | null
           with_check: string | null
         }
+        ComputedFields: never
         Insert: {
           backed_up_at?: string | null
           cmd?: string | null
@@ -48,6 +128,7 @@ export type Database = {
           sender_id: string | null
           status: string | null
         }
+        ComputedFields: never
         Insert: {
           backed_up_at?: string | null
           conversation_id?: string | null
@@ -74,6 +155,7 @@ export type Database = {
           id: string | null
           read_at: string | null
         }
+        ComputedFields: never
         Insert: {
           backed_up_at?: string | null
           id?: string | null
@@ -92,6 +174,7 @@ export type Database = {
           def: string | null
           proname: unknown
         }
+        ComputedFields: never
         Insert: {
           backed_up_at?: string | null
           def?: string | null
@@ -111,6 +194,7 @@ export type Database = {
           last_read_at: string | null
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           backed_up_at?: string | null
           conversation_id?: string | null
@@ -130,6 +214,7 @@ export type Database = {
           name: string
           ran_at: string
         }
+        ComputedFields: never
         Insert: {
           name: string
           ran_at?: string
@@ -150,6 +235,7 @@ export type Database = {
           tablename: unknown
           with_check: string | null
         }
+        ComputedFields: never
         Insert: {
           backed_up_at?: string | null
           cmd?: string | null
@@ -179,6 +265,7 @@ export type Database = {
           points_adjustment: number | null
           university_number: string | null
         }
+        ComputedFields: never
         Insert: {
           backed_up_at?: string | null
           card_theme_id?: string | null
@@ -213,6 +300,7 @@ export type Database = {
           title: string | null
           type: string | null
         }
+        ComputedFields: never
         Insert: {
           actor_avatar?: string | null
           actor_id?: string | null
@@ -245,12 +333,63 @@ export type Database = {
         }
         Relationships: []
       }
+      _bk_ach_admin_20261130: {
+        Row: {
+          key: string | null
+          unlocked_at: string | null
+          user_id: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          key?: string | null
+          unlocked_at?: string | null
+          user_id?: string | null
+        }
+        Update: {
+          key?: string | null
+          unlocked_at?: string | null
+          user_id?: string | null
+        }
+        Relationships: []
+      }
+      _bk_app_version_20261130: {
+        Row: {
+          apk_url: string | null
+          id: number | null
+          latest_version_code: number | null
+          latest_version_name: string | null
+          min_supported_version_code: number | null
+          notes: string | null
+          updated_at: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          apk_url?: string | null
+          id?: number | null
+          latest_version_code?: number | null
+          latest_version_name?: string | null
+          min_supported_version_code?: number | null
+          notes?: string | null
+          updated_at?: string | null
+        }
+        Update: {
+          apk_url?: string | null
+          id?: number | null
+          latest_version_code?: number | null
+          latest_version_name?: string | null
+          min_supported_version_code?: number | null
+          notes?: string | null
+          updated_at?: string | null
+        }
+        Relationships: []
+      }
       _bk_cleanup_authusers: {
         Row: {
           created_at: string | null
           email: string | null
           id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           email?: string | null
@@ -272,6 +411,7 @@ export type Database = {
           name: string | null
           updated_at: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           created_by?: string | null
@@ -299,6 +439,7 @@ export type Database = {
           sender_id: string | null
           status: string | null
         }
+        ComputedFields: never
         Insert: {
           conversation_id?: string | null
           created_at?: string | null
@@ -325,6 +466,7 @@ export type Database = {
           last_read_at: string | null
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           conversation_id?: string | null
           hidden_at?: string | null
@@ -351,6 +493,7 @@ export type Database = {
           reply_to_id: string | null
           sender_id: string | null
         }
+        ComputedFields: never
         Insert: {
           content?: string | null
           conversation_id?: string | null
@@ -396,6 +539,7 @@ export type Database = {
           warning_count: number | null
           year: number | null
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           banned?: boolean | null
@@ -453,6 +597,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"] | null
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           id?: string | null
@@ -476,6 +621,7 @@ export type Database = {
           qual: string | null
           with_check: string | null
         }
+        ComputedFields: never
         Insert: {
           backed_up_at?: string | null
           cmd?: string | null
@@ -504,6 +650,7 @@ export type Database = {
           sender_id: string | null
           status: string | null
         }
+        ComputedFields: never
         Insert: {
           backed_up_at?: string | null
           conversation_id?: string | null
@@ -530,6 +677,7 @@ export type Database = {
           def: string | null
           proname: unknown
         }
+        ComputedFields: never
         Insert: {
           backed_up_at?: string | null
           def?: string | null
@@ -548,6 +696,7 @@ export type Database = {
           def: string | null
           proname: unknown
         }
+        ComputedFields: never
         Insert: {
           backed_up_at?: string | null
           def?: string | null
@@ -567,6 +716,7 @@ export type Database = {
           privilege_type: string | null
           table_name: unknown
         }
+        ComputedFields: never
         Insert: {
           backed_up_at?: string | null
           grantee?: unknown
@@ -587,6 +737,7 @@ export type Database = {
           def: string | null
           proname: unknown
         }
+        ComputedFields: never
         Insert: {
           backed_up_at?: string | null
           def?: string | null
@@ -611,6 +762,7 @@ export type Database = {
           reporter_id: string | null
           status: Database["public"]["Enums"]["report_status"] | null
         }
+        ComputedFields: never
         Insert: {
           backed_up_at?: string | null
           conversation_id?: string | null
@@ -645,6 +797,7 @@ export type Database = {
           tablename: unknown
           with_check: string | null
         }
+        ComputedFields: never
         Insert: {
           backed_up_at?: string | null
           cmd?: string | null
@@ -672,6 +825,7 @@ export type Database = {
           points: number | null
           verified: boolean | null
         }
+        ComputedFields: never
         Insert: {
           at?: string | null
           id?: string | null
@@ -692,6 +846,7 @@ export type Database = {
           def: string | null
           proname: unknown
         }
+        ComputedFields: never
         Insert: {
           backed_up_at?: string | null
           def?: string | null
@@ -710,6 +865,7 @@ export type Database = {
           grantee: unknown
           privilege_type: string | null
         }
+        ComputedFields: never
         Insert: {
           backed_up_at?: string | null
           grantee?: unknown
@@ -728,6 +884,7 @@ export type Database = {
           def: string | null
           proname: unknown
         }
+        ComputedFields: never
         Insert: {
           backed_up_at?: string | null
           def?: string | null
@@ -750,6 +907,7 @@ export type Database = {
           tablename: unknown
           with_check: string | null
         }
+        ComputedFields: never
         Insert: {
           backed_up_at?: string | null
           cmd?: string | null
@@ -777,6 +935,7 @@ export type Database = {
           id: string | null
           university_number: string | null
         }
+        ComputedFields: never
         Insert: {
           backed_up_at?: string | null
           hide_university_number?: boolean | null
@@ -799,6 +958,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"] | null
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           backed_up_at?: string | null
           created_at?: string | null
@@ -824,6 +984,7 @@ export type Database = {
           id: string
           target_user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           action: string
           admin_id: string
@@ -849,6 +1010,7 @@ export type Database = {
           content_type: string
           created_at: string
         }
+        ComputedFields: never
         Insert: {
           author_id: string
           content_id: string
@@ -873,6 +1035,7 @@ export type Database = {
           notes: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           apk_url?: string
           id?: number
@@ -899,6 +1062,7 @@ export type Database = {
           id: string
           word: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -917,6 +1081,7 @@ export type Database = {
           blocker_id: string
           created_at: string
         }
+        ComputedFields: never
         Insert: {
           blocked_id: string
           blocker_id: string
@@ -939,6 +1104,7 @@ export type Database = {
           parent_id: string | null
           post_id: string
         }
+        ComputedFields: never
         Insert: {
           author_id?: string | null
           content: string
@@ -984,6 +1150,7 @@ export type Database = {
           post_id: string | null
           source: string
         }
+        ComputedFields: never
         Insert: {
           author_id: string
           comment_id?: string | null
@@ -1041,6 +1208,7 @@ export type Database = {
           last_read_at: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           conversation_id: string
           hidden_at?: string | null
@@ -1074,6 +1242,7 @@ export type Database = {
           name: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by?: string | null
@@ -1104,6 +1273,7 @@ export type Database = {
           title: string
           url: string
         }
+        ComputedFields: never
         Insert: {
           course_id: string
           created_at?: string
@@ -1151,6 +1321,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           course_id: string
           created_at?: string
@@ -1184,6 +1355,7 @@ export type Database = {
           id: string
           image_paths: string[]
         }
+        ComputedFields: never
         Insert: {
           author_id: string
           content: string
@@ -1224,6 +1396,7 @@ export type Database = {
           updated_at: string
           year: number
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by?: string | null
@@ -1259,6 +1432,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           platform?: string
           token: string
@@ -1290,6 +1464,7 @@ export type Database = {
           sender_id: string
           status: string
         }
+        ComputedFields: never
         Insert: {
           conversation_id: string
           created_at?: string
@@ -1330,6 +1505,197 @@ export type Database = {
           },
         ]
       }
+      dq_assignments: {
+        Row: {
+          answered_at: string | null
+          assigned_at: string
+          chosen: number | null
+          correct: boolean | null
+          day: string
+          points: number
+          question_id: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          answered_at?: string | null
+          assigned_at?: string
+          chosen?: number | null
+          correct?: boolean | null
+          day: string
+          points?: number
+          question_id: string
+          user_id: string
+        }
+        Update: {
+          answered_at?: string | null
+          assigned_at?: string
+          chosen?: number | null
+          correct?: boolean | null
+          day?: string
+          points?: number
+          question_id?: string
+          user_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "dq_assignments_question_id_fkey"
+            columns: ["question_id"]
+            isOneToOne: false
+            referencedRelation: "dq_questions"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "dq_assignments_user_id_fkey"
+            columns: ["user_id"]
+            isOneToOne: false
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      dq_prefs: {
+        Row: {
+          level: number
+          subject_ids: string[]
+          updated_at: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          level?: number
+          subject_ids?: string[]
+          updated_at?: string
+          user_id: string
+        }
+        Update: {
+          level?: number
+          subject_ids?: string[]
+          updated_at?: string
+          user_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "dq_prefs_user_id_fkey"
+            columns: ["user_id"]
+            isOneToOne: true
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      dq_questions: {
+        Row: {
+          active: boolean
+          body: string
+          body_hash: string | null
+          correct_index: number
+          created_at: string
+          difficulty: number
+          explanation: string | null
+          id: string
+          level: number
+          major: Database["public"]["Enums"]["major_code"] | null
+          options: NonNullable<Json>
+          subject_id: string | null
+          track: string
+        }
+        ComputedFields: never
+        Insert: {
+          active?: boolean
+          body: string
+          body_hash?: never
+          correct_index: number
+          created_at?: string
+          difficulty?: number
+          explanation?: string | null
+          id?: string
+          level: number
+          major?: Database["public"]["Enums"]["major_code"] | null
+          options: NonNullable<Json>
+          subject_id?: string | null
+          track: string
+        }
+        Update: {
+          active?: boolean
+          body?: string
+          body_hash?: never
+          correct_index?: number
+          created_at?: string
+          difficulty?: number
+          explanation?: string | null
+          id?: string
+          level?: number
+          major?: Database["public"]["Enums"]["major_code"] | null
+          options?: NonNullable<Json>
+          subject_id?: string | null
+          track?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "dq_questions_subject_id_fkey"
+            columns: ["subject_id"]
+            isOneToOne: false
+            referencedRelation: "dq_subjects"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      dq_streaks: {
+        Row: {
+          best_streak: number
+          current_streak: number
+          last_day: string | null
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          best_streak?: number
+          current_streak?: number
+          last_day?: string | null
+          user_id: string
+        }
+        Update: {
+          best_streak?: number
+          current_streak?: number
+          last_day?: string | null
+          user_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "dq_streaks_user_id_fkey"
+            columns: ["user_id"]
+            isOneToOne: true
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      dq_subjects: {
+        Row: {
+          id: string
+          name_ar: string
+          name_en: string
+          sort: number
+          track: string
+        }
+        ComputedFields: never
+        Insert: {
+          id: string
+          name_ar: string
+          name_en: string
+          sort?: number
+          track: string
+        }
+        Update: {
+          id?: string
+          name_ar?: string
+          name_en?: string
+          sort?: number
+          track?: string
+        }
+        Relationships: []
+      }
       lecture_comments: {
         Row: {
           author_id: string
@@ -1339,6 +1705,7 @@ export type Database = {
           lecture_id: string
           parent_id: string | null
         }
+        ComputedFields: never
         Insert: {
           author_id: string
           content: string
@@ -1390,6 +1757,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           course_id: string
           created_at?: string
@@ -1433,6 +1801,7 @@ export type Database = {
           caller: string
           id: number
         }
+        ComputedFields: never
         Insert: {
           at?: string
           caller: string
@@ -1445,6 +1814,31 @@ export type Database = {
         }
         Relationships: []
       }
+      major_cups: {
+        Row: {
+          avg: number
+          created_at: string
+          pool: number
+          week_start: string
+          winner: Database["public"]["Enums"]["major_code"] | null
+        }
+        ComputedFields: never
+        Insert: {
+          avg?: number
+          created_at?: string
+          pool?: number
+          week_start: string
+          winner?: Database["public"]["Enums"]["major_code"] | null
+        }
+        Update: {
+          avg?: number
+          created_at?: string
+          pool?: number
+          week_start?: string
+          winner?: Database["public"]["Enums"]["major_code"] | null
+        }
+        Relationships: []
+      }
       message_reactions: {
         Row: {
           created_at: string
@@ -1453,6 +1847,7 @@ export type Database = {
           reaction: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -1497,6 +1892,7 @@ export type Database = {
           reporter_id: string
           status: Database["public"]["Enums"]["report_status"]
         }
+        ComputedFields: never
         Insert: {
           conversation_id?: string | null
           created_at?: string
@@ -1548,6 +1944,7 @@ export type Database = {
           reply_to_id: string | null
           sender_id: string
         }
+        ComputedFields: never
         Insert: {
           content: string
           conversation_id: string
@@ -1596,6 +1993,7 @@ export type Database = {
           university_number: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           contact_info?: string | null
           created_at?: string
@@ -1645,6 +2043,7 @@ export type Database = {
           title: string
           type: string
         }
+        ComputedFields: never
         Insert: {
           actor_avatar?: string | null
           actor_id?: string | null
@@ -1695,69 +2094,200 @@ export type Database = {
           action_button_text: string | null
           action_button_url: string | null
           badge_text: string
-          blocks: Json
+          blocks: NonNullable<Json>
           created_at: string
           description: string
           enabled: boolean
           end_date: string | null
           id: string
           image_url: string | null
-          participants: Json
-          poll_options: Json
-          style: Json
+          participants: NonNullable<Json>
+          poll_options: NonNullable<Json>
+          style: NonNullable<Json>
           target_major: string | null
           target_year: number | null
           theme: string
           title: string
           type: string
           updated_at: string
-          votes: Json
+          votes: NonNullable<Json>
         }
+        ComputedFields: never
         Insert: {
           action_button_text?: string | null
           action_button_url?: string | null
           badge_text: string
-          blocks?: Json
+          blocks?: NonNullable<Json>
           created_at?: string
           description: string
           enabled?: boolean
           end_date?: string | null
           id: string
           image_url?: string | null
-          participants?: Json
-          poll_options?: Json
-          style?: Json
+          participants?: NonNullable<Json>
+          poll_options?: NonNullable<Json>
+          style?: NonNullable<Json>
           target_major?: string | null
           target_year?: number | null
           theme: string
           title: string
           type: string
           updated_at?: string
-          votes?: Json
+          votes?: NonNullable<Json>
         }
         Update: {
           action_button_text?: string | null
           action_button_url?: string | null
           badge_text?: string
-          blocks?: Json
+          blocks?: NonNullable<Json>
           created_at?: string
           description?: string
           enabled?: boolean
           end_date?: string | null
           id?: string
           image_url?: string | null
-          participants?: Json
-          poll_options?: Json
-          style?: Json
+          participants?: NonNullable<Json>
+          poll_options?: NonNullable<Json>
+          style?: NonNullable<Json>
           target_major?: string | null
           target_year?: number | null
           theme?: string
           title?: string
           type?: string
           updated_at?: string
-          votes?: Json
+          votes?: NonNullable<Json>
         }
         Relationships: []
+      }
+      points_adjustments_log: {
+        Row: {
+          by_user: string | null
+          created_at: string
+          delta: number
+          id: number
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          by_user?: string | null
+          created_at?: string
+          delta: number
+          id?: never
+          user_id: string
+        }
+        Update: {
+          by_user?: string | null
+          created_at?: string
+          delta?: number
+          id?: never
+          user_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "points_adjustments_log_user_id_fkey"
+            columns: ["user_id"]
+            isOneToOne: false
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      post_poll_options: {
+        Row: {
+          id: string
+          position: number
+          post_id: string
+          text: string
+        }
+        ComputedFields: never
+        Insert: {
+          id?: string
+          position: number
+          post_id: string
+          text: string
+        }
+        Update: {
+          id?: string
+          position?: number
+          post_id?: string
+          text?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "post_poll_options_post_id_fkey"
+            columns: ["post_id"]
+            isOneToOne: false
+            referencedRelation: "post_polls"
+            referencedColumns: ["post_id"]
+          },
+        ]
+      }
+      post_poll_votes: {
+        Row: {
+          option_id: string
+          post_id: string
+          updated_at: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          option_id: string
+          post_id: string
+          updated_at?: string
+          user_id: string
+        }
+        Update: {
+          option_id?: string
+          post_id?: string
+          updated_at?: string
+          user_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "post_poll_votes_option_id_fkey"
+            columns: ["option_id"]
+            isOneToOne: false
+            referencedRelation: "post_poll_options"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "post_poll_votes_post_id_fkey"
+            columns: ["post_id"]
+            isOneToOne: false
+            referencedRelation: "post_polls"
+            referencedColumns: ["post_id"]
+          },
+        ]
+      }
+      post_polls: {
+        Row: {
+          closes_at: string | null
+          created_at: string
+          is_public: boolean
+          post_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          closes_at?: string | null
+          created_at?: string
+          is_public?: boolean
+          post_id: string
+        }
+        Update: {
+          closes_at?: string | null
+          created_at?: string
+          is_public?: boolean
+          post_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "post_polls_post_id_fkey"
+            columns: ["post_id"]
+            isOneToOne: true
+            referencedRelation: "posts"
+            referencedColumns: ["id"]
+          },
+        ]
       }
       post_reactions: {
         Row: {
@@ -1766,6 +2296,7 @@ export type Database = {
           reaction: Database["public"]["Enums"]["reaction_type"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           post_id: string
@@ -1797,6 +2328,7 @@ export type Database = {
           reporter_id: string
           status: Database["public"]["Enums"]["report_status"]
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -1837,6 +2369,7 @@ export type Database = {
           post_type: Database["public"]["Enums"]["post_type"]
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           accepted_answer_id?: string | null
           author_id?: string | null
@@ -1882,6 +2415,7 @@ export type Database = {
       }
       profiles: {
         Row: {
+          avatar_frame: string | null
           avatar_url: string | null
           banned: boolean
           bio: string | null
@@ -1906,7 +2440,9 @@ export type Database = {
           warning_count: number
           year: number | null
         }
+        ComputedFields: never
         Insert: {
+          avatar_frame?: string | null
           avatar_url?: string | null
           banned?: boolean
           bio?: string | null
@@ -1932,6 +2468,7 @@ export type Database = {
           year?: number | null
         }
         Update: {
+          avatar_frame?: string | null
           avatar_url?: string | null
           banned?: boolean
           bio?: string | null
@@ -1963,6 +2500,7 @@ export type Database = {
           id: number
           secret: string
         }
+        ComputedFields: never
         Insert: {
           id?: number
           secret?: string
@@ -1973,12 +2511,55 @@ export type Database = {
         }
         Relationships: []
       }
+      rival_history: {
+        Row: {
+          created_at: string
+          my_pts: number
+          result: string
+          rival_id: string
+          rival_name: string
+          rival_pts: number
+          user_id: string
+          week_start: string
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          my_pts: number
+          result: string
+          rival_id: string
+          rival_name?: string
+          rival_pts: number
+          user_id: string
+          week_start: string
+        }
+        Update: {
+          created_at?: string
+          my_pts?: number
+          result?: string
+          rival_id?: string
+          rival_name?: string
+          rival_pts?: number
+          user_id?: string
+          week_start?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "rival_history_user_id_fkey"
+            columns: ["user_id"]
+            isOneToOne: false
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       saved_posts: {
         Row: {
           created_at: string
           post_id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           post_id: string
@@ -2010,6 +2591,7 @@ export type Database = {
           created_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           can_courses?: boolean
           can_reports?: boolean
@@ -2032,6 +2614,43 @@ export type Database = {
         }
         Relationships: []
       }
+      takeover_log: {
+        Row: {
+          created_at: string
+          passed_id: string
+          passer_id: string
+          week_start: string
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          passed_id: string
+          passer_id: string
+          week_start: string
+        }
+        Update: {
+          created_at?: string
+          passed_id?: string
+          passer_id?: string
+          week_start?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "takeover_log_passed_id_fkey"
+            columns: ["passed_id"]
+            isOneToOne: false
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "takeover_log_passer_id_fkey"
+            columns: ["passer_id"]
+            isOneToOne: false
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       teacher_course_permissions: {
         Row: {
           can_add_materials: boolean
@@ -2040,6 +2659,7 @@ export type Database = {
           granted_by: string | null
           teacher_id: string
         }
+        ComputedFields: never
         Insert: {
           can_add_materials?: boolean
           course_id: string
@@ -2070,6 +2690,7 @@ export type Database = {
           id: number
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           at?: string
           id?: number
@@ -2088,6 +2709,7 @@ export type Database = {
           caller: string
           id: number
         }
+        ComputedFields: never
         Insert: {
           at?: string
           caller: string
@@ -2112,6 +2734,7 @@ export type Database = {
           used_at: string | null
           used_by: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by: string
@@ -2136,6 +2759,25 @@ export type Database = {
         }
         Relationships: []
       }
+      user_achievements: {
+        Row: {
+          key: string
+          unlocked_at: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          key: string
+          unlocked_at?: string
+          user_id: string
+        }
+        Update: {
+          key?: string
+          unlocked_at?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
       user_roles: {
         Row: {
           created_at: string
@@ -2143,6 +2785,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -2165,6 +2808,7 @@ export type Database = {
           reason: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -2188,6 +2832,7 @@ export type Database = {
           points: number | null
           verified: boolean | null
         }
+        ComputedFields: never
         Insert: {
           backed_up_at?: string | null
           id?: string | null
@@ -2207,6 +2852,15 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
+      _achievement_rows: {
+        Args: { _u: string }
+        Returns: {
+          key: string
+          progress: number
+          target: number
+        }[]
+      }
+      _is_teacher: { Args: { _u: string }; Returns: boolean }
       _notify: {
         Args: {
           _actor: string
@@ -2219,6 +2873,7 @@ export type Database = {
         }
         Returns: undefined
       }
+      _poll_json: { Args: { _me: string; _post: string }; Returns: Json }
       add_mentions: {
         Args: { _source: string; _source_id: string; _user_ids: string[] }
         Returns: Json
@@ -2252,7 +2907,7 @@ export type Database = {
         }[]
       }
       admin_list_teacher_invites: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           created_at: string
           expires_at: string
@@ -2300,12 +2955,16 @@ export type Database = {
         Args: { _course: string; _u: string }
         Returns: boolean
       }
+      check_achievements: { Args: { _u: string }; Returns: undefined }
       check_teacher_invite: { Args: { _token: string }; Returns: string }
       compute_rank: {
         Args: { _points: number }
         Returns: Database["public"]["Enums"]["rank_tier"]
       }
-      course_rating_summaries: { Args: never; Returns: Json }
+      course_rating_summaries: {
+        Args: Record<PropertyKey, never>
+        Returns: Json
+      }
       course_rating_summary: { Args: { _course: string }; Returns: Json }
       create_comment_as: {
         Args: {
@@ -2330,11 +2989,36 @@ export type Database = {
         }
         Returns: string
       }
+      create_post_poll: {
+        Args: {
+          _close_hours: number
+          _options: string[]
+          _post: string
+          _public: boolean
+        }
+        Returns: undefined
+      }
       delete_conversation: {
         Args: { _conv_id: string; _user_id: string }
         Returns: undefined
       }
       dm_requests_for_closed_user: { Args: { _u: string }; Returns: undefined }
+      dq_answer: { Args: { _choice: number; _question: string }; Returns: Json }
+      dq_award: { Args: { _delta: number; _u: string }; Returns: undefined }
+      dq_my_prefs: { Args: Record<PropertyKey, never>; Returns: Json }
+      dq_points_for: { Args: { _track: string }; Returns: number }
+      dq_set_prefs: {
+        Args: { _level: number; _subjects: string[] }
+        Returns: undefined
+      }
+      dq_state: { Args: { _day: string; _u: string }; Returns: Json }
+      dq_streak_counts_wrong: {
+        Args: Record<PropertyKey, never>
+        Returns: boolean
+      }
+      dq_today: { Args: Record<PropertyKey, never>; Returns: Json }
+      dq_today_khartoum: { Args: Record<PropertyKey, never>; Returns: string }
+      dq_track: { Args: { _u: string }; Returns: string }
       get_anonymous_authors: {
         Args: { _ids: string[]; _type: string }
         Returns: {
@@ -2353,7 +3037,7 @@ export type Database = {
         }[]
       }
       get_courses_with_counts: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           created_at: string
           files_count: number
@@ -2404,7 +3088,7 @@ export type Database = {
         }[]
       }
       get_message_reports_admin: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           conversation_id: string
           created_at: string
@@ -2421,10 +3105,27 @@ export type Database = {
         }[]
       }
       get_my_teacher_courses: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           course_id: string
           course_name: string
+        }[]
+      }
+      get_poll_voters: {
+        Args: { _post: string }
+        Returns: {
+          avatar_url: string
+          full_name: string
+          option_id: string
+          user_id: string
+        }[]
+      }
+      get_post_polls: { Args: { _ids: string[] }; Returns: Json[] }
+      get_public_cosmetics: {
+        Args: { _ids: string[] }
+        Returns: {
+          avatar_frame: string
+          id: string
         }[]
       }
       get_public_profiles: {
@@ -2442,7 +3143,7 @@ export type Database = {
         }[]
       }
       get_recent_admin_activity: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           activity_type: string
           created_at: string
@@ -2475,23 +3176,42 @@ export type Database = {
         Returns: boolean
       }
       is_main_admin: { Args: { _user_id: string }; Returns: boolean }
+      league_state: { Args: Record<PropertyKey, never>; Returns: Json }
       leave_conversation: {
         Args: { _conv_id: string; _user_id: string }
         Returns: undefined
       }
-      main_admin_id: { Args: never; Returns: string }
+      main_admin_id: { Args: Record<PropertyKey, never>; Returns: string }
+      major_cup_freeze: {
+        Args: { _week: string }
+        Returns: {
+          avg: number
+          created_at: string
+          pool: number
+          week_start: string
+          winner: Database["public"]["Enums"]["major_code"] | null
+        }
+        SetofOptions: {
+          from: "*"
+          to: "major_cups"
+          isOneToOne: true
+          isSetofReturn: false
+        }
+      }
+      major_league: { Args: { _week: string }; Returns: Json }
       mark_conversation_read: {
         Args: { _conv_id: string; _user_id: string }
         Returns: undefined
       }
-      my_staff_caps: { Args: never; Returns: Json }
-      nexus_is_admin: { Args: never; Returns: boolean }
+      my_achievements: { Args: Record<PropertyKey, never>; Returns: Json }
+      my_staff_caps: { Args: Record<PropertyKey, never>; Returns: Json }
+      nexus_is_admin: { Args: Record<PropertyKey, never>; Returns: boolean }
       public_card_theme: { Args: { _id: string }; Returns: string }
       rate_course: { Args: { _course: string; _rating: number }; Returns: Json }
       redeem_teacher_invite: { Args: { _token: string }; Returns: Json }
       refresh_points: { Args: { _u: string }; Returns: undefined }
       reported_users: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           avatar_url: string
           full_name: string
@@ -2501,6 +3221,28 @@ export type Database = {
         }[]
       }
       resolve_login_email: { Args: { _number: string }; Returns: string }
+      rival_freeze: { Args: { _u: string; _week: string }; Returns: undefined }
+      rival_history_list: {
+        Args: Record<PropertyKey, never>
+        Returns: {
+          created_at: string
+          my_pts: number
+          result: string
+          rival_id: string
+          rival_name: string
+          rival_pts: number
+          user_id: string
+          week_start: string
+        }[]
+        SetofOptions: {
+          from: "*"
+          to: "rival_history"
+          isOneToOne: false
+          isSetofReturn: true
+        }
+      }
+      rival_of: { Args: { _u: string }; Returns: Json }
+      rival_state: { Args: Record<PropertyKey, never>; Returns: Json }
       search_mention_candidates: {
         Args: { _limit?: number; _q: string }
         Returns: {
@@ -2519,7 +3261,11 @@ export type Database = {
           university_number: string
         }[]
       }
-      set_terms_accepted: { Args: never; Returns: undefined }
+      set_avatar_frame: { Args: { _frame: string }; Returns: undefined }
+      set_terms_accepted: {
+        Args: Record<PropertyKey, never>
+        Returns: undefined
+      }
       share_lecture_as_post: {
         Args: { _content: string; _lecture_id: string }
         Returns: string
@@ -2535,6 +3281,19 @@ export type Database = {
         Args: { p_option_id: string; p_user_id: string }
         Returns: Json
       }
+      vote_post_poll: {
+        Args: { _option: string; _post: string }
+        Returns: Json
+      }
+      weekly_user_points: {
+        Args: { _u: string; _week: string }
+        Returns: number
+      }
+      wk_current: { Args: Record<PropertyKey, never>; Returns: string }
+      wk_hi: { Args: { _week: string }; Returns: string }
+      wk_is_staff: { Args: { _u: string }; Returns: boolean }
+      wk_lo: { Args: { _week: string }; Returns: string }
+      wk_start: { Args: { _d: string }; Returns: string }
     }
     Enums: {
       app_role: "student" | "teacher" | "admin" | "sub_admin"
