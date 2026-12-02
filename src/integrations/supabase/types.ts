@@ -1003,6 +1003,25 @@ export type Database = {
         }
         Relationships: []
       }
+      ai_helper_usage: {
+        Row: {
+          count: number
+          day: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          count?: number
+          day: string
+          user_id: string
+        }
+        Update: {
+          count?: number
+          day?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
       anonymous_authors: {
         Row: {
           author_id: string
