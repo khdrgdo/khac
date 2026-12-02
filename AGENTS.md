@@ -10,3 +10,6 @@
 > the editor, so keep the branch in a working state.
 
 <!-- LOVABLE:END -->
+
+- Keep mobile return UI in the root-mounted MobileReturnGate and validate expiring callbacks through mobileAuthBridge so all website routes share the same callback contract.
+- Keep AI helper daily usage inaccessible to client roles; only authenticated, privileged backend requests may maintain its user/day counters.
