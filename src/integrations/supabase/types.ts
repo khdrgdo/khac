@@ -352,6 +352,22 @@ export type Database = {
         }
         Relationships: []
       }
+      _bk_anonowner_fix_20261203: {
+        Row: {
+          def: string | null
+          note: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          def?: string | null
+          note?: string | null
+        }
+        Update: {
+          def?: string | null
+          note?: string | null
+        }
+        Relationships: []
+      }
       _bk_app_version_20261130: {
         Row: {
           apk_url: string | null
@@ -612,6 +628,22 @@ export type Database = {
         }
         Relationships: []
       }
+      _bk_created_at_fix_20261203: {
+        Row: {
+          at: string | null
+          def: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          at?: string | null
+          def?: string | null
+        }
+        Update: {
+          at?: string | null
+          def?: string | null
+        }
+        Relationships: []
+      }
       _bk_dmfix_cm_policies: {
         Row: {
           backed_up_at: string | null
@@ -837,6 +869,22 @@ export type Database = {
           id?: string | null
           points?: number | null
           verified?: boolean | null
+        }
+        Relationships: []
+      }
+      _bk_realtime_fix_20261203: {
+        Row: {
+          at: string | null
+          note: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          at?: string | null
+          note?: string | null
+        }
+        Update: {
+          at?: string | null
+          note?: string | null
         }
         Relationships: []
       }
@@ -2432,6 +2480,37 @@ export type Database = {
           },
         ]
       }
+      problem_reports: {
+        Row: {
+          app_version: string | null
+          created_at: string
+          id: string
+          kind: string
+          message: string
+          stack: string | null
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          app_version?: string | null
+          created_at?: string
+          id?: string
+          kind?: string
+          message: string
+          stack?: string | null
+          user_id?: string
+        }
+        Update: {
+          app_version?: string | null
+          created_at?: string
+          id?: string
+          kind?: string
+          message?: string
+          stack?: string | null
+          user_id?: string
+        }
+        Relationships: []
+      }
       profiles: {
         Row: {
           avatar_frame: string | null
@@ -3226,6 +3305,7 @@ export type Database = {
       my_staff_caps: { Args: Record<PropertyKey, never>; Returns: Json }
       nexus_is_admin: { Args: Record<PropertyKey, never>; Returns: boolean }
       public_card_theme: { Args: { _id: string }; Returns: string }
+      purge_old_notifications: { Args: { keep_days?: number }; Returns: number }
       rate_course: { Args: { _course: string; _rating: number }; Returns: Json }
       redeem_teacher_invite: { Args: { _token: string }; Returns: Json }
       refresh_points: { Args: { _u: string }; Returns: undefined }
